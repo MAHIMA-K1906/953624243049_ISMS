@@ -1,0 +1,29 @@
+# ISMS - Intern Student Management System
+
+## Admin Portal
+- Admin Login
+- Add, Edit and Delete Students
+- Add and Manage Mentors
+- Assign Students to Mentors
+- Manage Internship Details
+- View Attendance and Reports
+
+## Mentor Portal
+- Mentor Login
+- View Assigned Students
+- Assign Tasks
+- Track Student Progress
+- Mark Attendance
+- Provide Feedback
+- Evaluate Student Performance
+
+## Student Portal
+- Student Login
+- View Profile
+- View Mentor Details
+- View Internship Details
+- View Assigned Tasks
+- Submit Task Reports
+- Check Attendance
+- Track Internship Progress
+- View Feedback
